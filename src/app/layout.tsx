@@ -3,6 +3,10 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { getCurrentLocale, getCurrentDictionary } from "@/lib/i18n-server";
 import { generatePageSeo, generateOrganizationJsonLd } from "@/lib/seo";
 import { ThemeProvider } from "./providers";
+import { StoreProvider } from "./_components/store-provider";
+import { SiteHeader } from "./_components/site-header";
+import { SiteFooter } from "./_components/site-footer";
+import { PixelTracker } from "./_components/pixel-tracker";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -27,7 +31,7 @@ export async function generateMetadata(): Promise<Metadata> {
     appleWebApp: {
       capable: true,
       statusBarStyle: "default",
-      title: dict.metadata.title,
+      title: dict.common.appName,
     },
     formatDetection: {
       telephone: false,
@@ -37,8 +41,8 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#09090b" },
+    { media: "(prefers-color-scheme: light)", color: "#faf6f0" },
+    { media: "(prefers-color-scheme: dark)", color: "#120d0a" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -60,7 +64,6 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        {/* JSON-LD Structured Data — Organization */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -68,14 +71,19 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="flex min-h-full flex-col bg-background text-foreground">
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <StoreProvider>
+            <PixelTracker event="PageView" />
+            <SiteHeader />
+            <main className="flex-1">{children}</main>
+            <SiteFooter />
+          </StoreProvider>
         </ThemeProvider>
       </body>
     </html>

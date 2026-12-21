@@ -1,50 +1,74 @@
+/* Design system: Sangrai Nusantara Roastery — Warm Espresso & Kraft Paper D2C */
+/* Tokens mapped at :root and .dark via Tailwind v4 @theme inline; mobile-first, zero inline styles */
 @import "tailwindcss";
 
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
-  --card: #ffffff;
-  --card-foreground: #09090b;
-  --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
-  --radius: 0.5rem;
+  --background: #faf6f0;
+  --foreground: #1e1510;
+  --card: #fffdf9;
+  --card-foreground: #1e1510;
+  --popover: #fffdf9;
+  --popover-foreground: #1e1510;
+  --primary: #7c2d12;
+  --primary-hover: #92400e;
+  --primary-foreground: #faf6f0;
+  --secondary: #f2e9dc;
+  --secondary-foreground: #3b2618;
+  --muted: #eee3d3;
+  --muted-foreground: #6b5344;
+  --accent: #e8dac6;
+  --accent-foreground: #2b1c12;
+  --fresh: #15803d;
+  --fresh-soft: #dcfce7;
+  --fresh-foreground: #14532d;
+  --roast-light: #d97706;
+  --roast-medium: #92400e;
+  --roast-dark: #451a03;
+  --warning: #b45309;
+  --warning-soft: #fef3c7;
+  --destructive: #b91c1c;
+  --destructive-foreground: #fffdf9;
+  --border: #e3d5c3;
+  --input: #d9c7b0;
+  --ring: #7c2d12;
+  --surface-elevated: #f5ede2;
+  --surface-kraft: #efe3d0;
+  --radius: 0.75rem;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #09090b;
-  --card-foreground: #fafafa;
-  --popover: #09090b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --destructive-foreground: #fafafa;
-  --border: #27272a;
-  --input: #27272a;
-  --ring: #d4d4d8;
+  --background: #120d0a;
+  --foreground: #f5ebe0;
+  --card: #1b1410;
+  --card-foreground: #f5ebe0;
+  --popover: #201813;
+  --popover-foreground: #f5ebe0;
+  --primary: #d97706;
+  --primary-hover: #b45309;
+  --primary-foreground: #120d0a;
+  --secondary: #261c16;
+  --secondary-foreground: #f0e2d3;
+  --muted: #2a201a;
+  --muted-foreground: #b8a391;
+  --accent: #31251d;
+  --accent-foreground: #f5ebe0;
+  --fresh: #22c55e;
+  --fresh-soft: #102a1a;
+  --fresh-foreground: #86efac;
+  --roast-light: #fbbf24;
+  --roast-medium: #d97706;
+  --roast-dark: #f5ebe0;
+  --warning: #f59e0b;
+  --warning-soft: #2e200b;
+  --destructive: #ef4444;
+  --destructive-foreground: #120d0a;
+  --border: #33261e;
+  --input: #3e2f25;
+  --ring: #d97706;
+  --surface-elevated: #221914;
+  --surface-kraft: #281e17;
 }
 
 @theme inline {
@@ -55,6 +79,7 @@
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
@@ -62,21 +87,90 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-fresh: var(--fresh);
+  --color-fresh-soft: var(--fresh-soft);
+  --color-fresh-foreground: var(--fresh-foreground);
+  --color-roast-light: var(--roast-light);
+  --color-roast-medium: var(--roast-medium);
+  --color-roast-dark: var(--roast-dark);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-kraft: var(--surface-kraft);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 6px);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
+html,
 body {
+  overflow-x: clip;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.kraft-grain {
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--primary) 6%, transparent) 0.75px, transparent 0.75px),
+    radial-gradient(color-mix(in srgb, var(--foreground) 4%, transparent) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+.drawer-backdrop {
+  animation: fade-in 180ms ease-out;
+}
+
+.drawer-panel {
+  animation: slide-in-right 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer-backdrop,
+  .drawer-panel {
+    animation: none;
+  }
 }

@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Sangrai Nusantara Roastery",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -22,7 +22,11 @@
     "about": "Tentang",
     "contact": "Kontak",
     "menu": "Menu",
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "catalog": "Katalog",
+    "subscription": "Langganan",
+    "cart": "Keranjang",
+    "checkout": "Checkout"
   },
   "theme": {
     "label": "Tema",
@@ -31,40 +35,40 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
+    "title": "Kopi Sangrai Segar & Pantry Artisan Nusantara",
+    "subtitle": "Disangrai dalam batch kecil setiap Selasa & Jumat. Pilih berat, tingkat gilingan, dan nikmati pengiriman instan atau langganan bulanan otomatis.",
+    "description": "Pesan langsung tanpa antre balas chat manual.",
     "templates": "Template",
     "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "deployNow": "Belanja Sekarang",
+    "documentation": "Lihat Langganan"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "Sangrai Nusantara Roastery — Kopi Sangrai & Makanan Kemasan",
+    "description": "Storefront D2C biji kopi specialty Nusantara (Single Origin, House Blend, Drip Bag, Cold Brew) & camilan kemasan artisan dengan pilihan berat 100g–1kg, gilingan segar, dan langganan bulanan."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau produk yang Anda cari tidak tersedia di etalase kami.",
     "serverError": "Kesalahan Server",
-    "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
+    "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi beberapa saat lagi.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} Sangrai Nusantara Roastery. Semua hak dilindungi.",
+    "madeWith": "Disangrai segar di Yogyakarta"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
     "subtitle": "Keamanan tingkat tinggi & URL yang bersih untuk Next.js",
-    "intro": "Halaman ini menunjukkan implementasi dari dua teknik pengamanan ID yang telah diintegrasikan ke dalam template ini.",
+    "intro": "Halaman ini menunjukkan implementasi utilitas pengamanan ID pada fondasi proyek.",
     "obfuscationTitle": "1. Penyamaran ID (Sqids)",
-    "obfuscationDesc": "Mengubah ID integer berurutan (misal dari database) menjadi string acak pendek dan ramah URL. Cocok untuk menyembunyikan ID agar tidak ditebak.",
+    "obfuscationDesc": "Mengubah ID integer berurutan menjadi string acak pendek dan ramah URL.",
     "obfuscationPlaceholder": "Masukkan ID angka positif (misal: 12345)",
     "obfuscateButton": "Samarkan ID",
     "deobfuscateButton": "Kembalikan ID",
     "encryptionTitle": "2. Enkripsi Kriptografis (AES-256-GCM)",
-    "encryptionDesc": "Enkripsi tingkat tinggi yang aman, terautentikasi (AES-GCM), dan anti-manipulasi. Hanya berjalan di sisi server (Server Component / Action).",
+    "encryptionDesc": "Enkripsi terautentikasi (AES-GCM) khusus sisi server.",
     "encryptionPlaceholder": "Masukkan teks atau UUID sensitif",
     "encryptButton": "Enkripsi Teks",
     "decryptButton": "Dekripsi Teks",
@@ -74,5 +78,21 @@
     "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
+  },
+  "roastery": {
+    "statusOpen": "Roastery Buka",
+    "latestBatchLabel": "Batch Terbaru",
+    "popularTag": "#Populer",
+    "bestSellerTitle": "Pilihan Favorit Pekan Ini",
+    "categoriesTitle": "Jelajahi Koleksi",
+    "subscriptionBannerTitle": "Langganan Rutin, Hemat hingga 12%",
+    "subscriptionBannerDesc": "Atur profil rasa, berat, dan jadwal kirim 2 atau 4 minggu sekali. Otomatis disangrai ulang sebelum berangkat.",
+    "reviewsTitle": "Cerita dari Meja Seduh Pelanggan",
+    "catalogTitle": "Katalog Kopi & Makanan Kemasan",
+    "catalogSubtitle": "Filter berdasarkan kategori, tingkat sangrai, profil rasa, berat tersedia, dan stok batch aktif.",
+    "cartTitle": "Keranjang Belanja",
+    "checkoutTitle": "Checkout & Pembayaran",
+    "orderTitle": "Status & Invoice Pesanan",
+    "subscriptionTitle": "Konfigurator Langganan Bulanan"
   }
 }

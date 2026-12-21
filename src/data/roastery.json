@@ -1,0 +1,606 @@
+{
+  "brand": {
+    "name": "Sangrai Nusantara Roastery",
+    "shortName": "Sangrai Nusantara",
+    "tagline": "Sangrai batch kecil dari kebun pegunungan Indonesia, siap seduh tanpa antre chat.",
+    "status": "Buka",
+    "operatingHours": "Senin – Sabtu, 08.00 – 19.00 WIB",
+    "roastSchedule": "Jadwal sangrai: Selasa & Jumat (kirim maksimal H+1)",
+    "sameDayCutoff": "Pesanan sebelum 14.00 WIB dikirim hari yang sama",
+    "address": "Jl. Prawirotaman No. 42, Brontokusuman, Yogyakarta 55153",
+    "whatsapp": "+62 812-2704-8821",
+    "email": "halo@sangrainusantara.id",
+    "instagram": "@sangrainusantara",
+    "latestBatch": {
+      "code": "SN-2612-B4",
+      "roastedAt": "2026-12-19",
+      "roasterName": "Bima Pratama",
+      "totalKg": 64,
+      "note": "Panen akhir musim Gayo, Toraja, dan Kintamani siap kirim."
+    }
+  },
+  "categories": [
+    {
+      "id": "single-origin",
+      "label": "Single Origin",
+      "description": "Biji kopi satu kebun dengan karakter terroir jelas untuk V60 & pour over.",
+      "image": "/images/pouch-single-origin.svg"
+    },
+    {
+      "id": "house-blend",
+      "label": "House Blend",
+      "description": "Racikan seimbang espresso & kopi susu dengan crema tebal dan body manis.",
+      "image": "/images/pouch-house-blend.svg"
+    },
+    {
+      "id": "drip-bag",
+      "label": "Drip Bag",
+      "description": "Praktis tinggal tuang air panas di kantor, perjalanan, atau meja kerja.",
+      "image": "/images/box-drip-bag.svg"
+    },
+    {
+      "id": "cold-brew",
+      "label": "Cold Brew",
+      "description": "Ekstraksi dingin 16 jam siap minum dengan keasaman rendah dan rasa bersih.",
+      "image": "/images/bottle-cold-brew.svg"
+    },
+    {
+      "id": "makanan-kemasan",
+      "label": "Makanan Kemasan",
+      "description": "Granola panggang, cookies mentega, dan sambal artisan pendamping seduhan.",
+      "image": "/images/pouch-granola.svg"
+    }
+  ],
+  "grindOptions": [
+    {
+      "id": "biji-utuh",
+      "label": "Biji Utuh",
+      "sublabel": "Whole Bean — simpan aroma paling lama"
+    },
+    {
+      "id": "halus",
+      "label": "Halus / Espresso",
+      "sublabel": "Mesin espresso, mokapot, atau tubruk halus"
+    },
+    {
+      "id": "sedang",
+      "label": "Sedang / V60",
+      "sublabel": "Pour over, V60, Kalita, drip maker"
+    },
+    {
+      "id": "kasar",
+      "label": "Kasar / French Press",
+      "sublabel": "French press, cold brew, plunger"
+    }
+  ],
+  "shippingMethods": [
+    {
+      "id": "instan",
+      "label": "Instan (1–3 Jam)",
+      "courier": "Kurir Instan Dalam Kota",
+      "eta": "Tiba hari ini, 1–3 jam",
+      "baseRate": 22000,
+      "perKgRate": 8000,
+      "maxKg": 10,
+      "freeThresholdSubtotal": null,
+      "description": "Cocok untuk kebutuhan kafe kecil, kantor, atau cold brew dingin."
+    },
+    {
+      "id": "same-day",
+      "label": "Same Day (6–8 Jam)",
+      "courier": "Sameday Express",
+      "eta": "Tiba malam ini sebelum 21.00",
+      "baseRate": 16000,
+      "perKgRate": 6000,
+      "maxKg": 5,
+      "freeThresholdSubtotal": 350000,
+      "description": "Gratis ongkir untuk belanja minimal Rp350.000 (radius kota)."
+    },
+    {
+      "id": "reguler",
+      "label": "Reguler (2–4 Hari)",
+      "courier": "JNE / SiCepat Reguler",
+      "eta": "2–4 hari kerja seluruh Indonesia",
+      "baseRate": 12000,
+      "perKgRate": 10000,
+      "maxKg": 30,
+      "freeThresholdSubtotal": 250000,
+      "description": "Gratis ongkir hingga Rp20.000 untuk belanja minimal Rp250.000."
+    }
+  ],
+  "cities": [
+    { "id": "yogyakarta", "name": "Yogyakarta & Sleman", "zoneMultiplier": 1 },
+    { "id": "jakarta", "name": "Jabodetabek", "zoneMultiplier": 1.25 },
+    { "id": "bandung", "name": "Bandung Raya", "zoneMultiplier": 1.2 },
+    { "id": "surabaya", "name": "Surabaya & Malang", "zoneMultiplier": 1.25 },
+    { "id": "bali", "name": "Denpasar & Bali", "zoneMultiplier": 1.35 },
+    { "id": "luar-jawa", "name": "Luar Jawa (Estimasi)", "zoneMultiplier": 1.65 }
+  ],
+  "vouchers": [
+    {
+      "code": "SANGRAI15",
+      "title": "Diskon 15% Batch Pertama",
+      "description": "Potongan 15% (maks. Rp50.000) untuk minimal belanja Rp150.000.",
+      "type": "percent",
+      "value": 15,
+      "maxDiscount": 50000,
+      "minSubtotal": 150000
+    },
+    {
+      "code": "NGOPIHEMAT",
+      "title": "Potongan Langsung Rp25.000",
+      "description": "Hemat Rp25.000 untuk transaksi minimal Rp200.000.",
+      "type": "fixed",
+      "value": 25000,
+      "maxDiscount": 25000,
+      "minSubtotal": 200000
+    },
+    {
+      "code": "GRATISONGKIR",
+      "title": "Subsidi Ongkir Rp20.000",
+      "description": "Potongan biaya pengiriman hingga Rp20.000 untuk minimal belanja Rp120.000.",
+      "type": "shipping",
+      "value": 20000,
+      "maxDiscount": 20000,
+      "minSubtotal": 120000
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "qris",
+      "label": "QRIS Instan",
+      "provider": "BCA / GoPay / OVO / DANA / ShopeePay",
+      "fee": 0,
+      "description": "Scan satu kode QR dari aplikasi bank atau e-wallet mana pun."
+    },
+    {
+      "id": "va",
+      "label": "Virtual Account",
+      "provider": "BCA • Mandiri • BNI • BRI",
+      "fee": 0,
+      "description": "Nomor rekening unik diverifikasi otomatis dalam hitungan detik."
+    },
+    {
+      "id": "ewallet",
+      "label": "E-Wallet Langsung",
+      "provider": "GoPay • ShopeePay • OVO • DANA",
+      "fee": 0,
+      "description": "Konfirmasi cepat langsung dari aplikasi dompet digital Anda."
+    }
+  ],
+  "subscriptionPlans": [
+    {
+      "id": "biweekly",
+      "label": "Setiap 2 Minggu",
+      "intervalWeeks": 2,
+      "discountPercent": 12,
+      "badge": "Paling Hemat",
+      "description": "Ideal untuk peminum kopi 2 cangkir/hari atau kantor kecil."
+    },
+    {
+      "id": "monthly",
+      "label": "Setiap 4 Minggu",
+      "intervalWeeks": 4,
+      "discountPercent": 10,
+      "badge": "Favorit Rumahan",
+      "description": "Stok bulanan konsisten, bebas repot pesan ulang manual."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-gayo-natural",
+      "slug": "aceh-gayo-natural-takengon",
+      "name": "Aceh Gayo Natural Takengon",
+      "category": "single-origin",
+      "kind": "coffee",
+      "origin": "Takengon, Aceh Tengah",
+      "altitude": "1.550 – 1.700 mdpl",
+      "process": "Natural Anaerobic",
+      "roastLevel": "Light",
+      "tastingNotes": ["Strohberi", "Gula Aren", "Cokelat Susu"],
+      "flavorProfile": "Fruity & Sweet",
+      "description": "Arabika dataran tinggi Takengon yang difermentasi natural 72 jam. Menghasilkan aroma stroberi matang, manis gula aren bersih, dan aftertaste cokelat susu yang lembut saat diseduh V60.",
+      "brewGuide": "15g kopi : 240ml air 92°C, giling Sedang/V60, total waktu 2:35 menit.",
+      "images": [
+        "/images/pouch-single-origin.svg",
+        "/images/pouch-gayo-detail.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": true,
+      "discountPercent": 12,
+      "rating": 4.9,
+      "reviewCount": 148,
+      "batch": {
+        "code": "SN-2612-GY1",
+        "roastedAt": "2026-12-19",
+        "stockTotal": 48,
+        "stockRemaining": 14,
+        "roastProfile": "Light Filter"
+      },
+      "supportsGrind": true,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "gayo-100", "weightLabel": "100g", "weightGrams": 100, "price": 54000, "originalPrice": 62000, "stock": 18 },
+        { "id": "gayo-200", "weightLabel": "200g", "weightGrams": 200, "price": 98000, "originalPrice": 112000, "stock": 14 },
+        { "id": "gayo-250", "weightLabel": "250g", "weightGrams": 250, "price": 118000, "originalPrice": 135000, "stock": 10 },
+        { "id": "gayo-500", "weightLabel": "500g", "weightGrams": 500, "price": 225000, "originalPrice": 255000, "stock": 6 },
+        { "id": "gayo-1000", "weightLabel": "1kg", "weightGrams": 1000, "price": 430000, "originalPrice": 490000, "stock": 3 }
+      ]
+    },
+    {
+      "id": "prod-kintamani-washed",
+      "slug": "bali-kintamani-honey-citrus",
+      "name": "Bali Kintamani Honey Citrus",
+      "category": "single-origin",
+      "kind": "coffee",
+      "origin": "Kintamani, Bali",
+      "altitude": "1.300 – 1.500 mdpl",
+      "process": "Yellow Honey",
+      "roastLevel": "Light",
+      "tastingNotes": ["Jeruk Kintamani", "Madu Hutan", "Teh Melati"],
+      "flavorProfile": "Floral & Citrus",
+      "description": "Tumbuh berdampingan dengan kebun jeruk di lereng Gunung Batur. Keasaman jeruk segar yang cerah dipadu manis madu hutan dan akhir rasa teh melati yang ringan.",
+      "brewGuide": "14g kopi : 225ml air 93°C, giling Sedang/V60, blooming 35 detik.",
+      "images": [
+        "/images/pouch-kintamani.svg",
+        "/images/pouch-single-origin.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": false,
+      "discountPercent": 10,
+      "rating": 4.8,
+      "reviewCount": 94,
+      "batch": {
+        "code": "SN-2612-KT2",
+        "roastedAt": "2026-12-19",
+        "stockTotal": 40,
+        "stockRemaining": 21,
+        "roastProfile": "Light Filter"
+      },
+      "supportsGrind": true,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "kt-100", "weightLabel": "100g", "weightGrams": 100, "price": 52000, "originalPrice": 58000, "stock": 12 },
+        { "id": "kt-200", "weightLabel": "200g", "weightGrams": 200, "price": 94000, "originalPrice": 105000, "stock": 16 },
+        { "id": "kt-250", "weightLabel": "250g", "weightGrams": 250, "price": 114000, "originalPrice": 128000, "stock": 9 },
+        { "id": "kt-500", "weightLabel": "500g", "weightGrams": 500, "price": 216000, "originalPrice": 240000, "stock": 5 },
+        { "id": "kt-1000", "weightLabel": "1kg", "weightGrams": 1000, "price": 412000, "originalPrice": 460000, "stock": 2 }
+      ]
+    },
+    {
+      "id": "prod-toraja-sapan",
+      "slug": "toraja-sapan-semi-washed",
+      "name": "Toraja Sapan Semi-Washed",
+      "category": "single-origin",
+      "kind": "coffee",
+      "origin": "Sapan, Toraja Utara",
+      "altitude": "1.600 – 1.850 mdpl",
+      "process": "Wet Hulled / Semi-Washed",
+      "roastLevel": "Medium",
+      "tastingNotes": ["Cokelat Hitam", "Rempah Kayu Manis", "Karamel"],
+      "flavorProfile": "Chocolate & Nutty",
+      "description": "Klasik Toraja bertubuh penuh dengan keasaman rendah, karakter cokelat hitam yang pekat, serta sentuhan rempah hangat. Sangat nikmat sebagai French Press maupun kopi tubruk premium.",
+      "brewGuide": "18g kopi : 270ml air 91°C, giling Kasar/French Press, seduh 4 menit.",
+      "images": [
+        "/images/pouch-toraja.svg",
+        "/images/pouch-single-origin.svg"
+      ],
+      "isPopular": false,
+      "isBestSeller": true,
+      "discountPercent": 8,
+      "rating": 4.9,
+      "reviewCount": 112,
+      "batch": {
+        "code": "SN-2612-TR1",
+        "roastedAt": "2026-12-16",
+        "stockTotal": 36,
+        "stockRemaining": 9,
+        "roastProfile": "Medium Omni"
+      },
+      "supportsGrind": true,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "tr-100", "weightLabel": "100g", "weightGrams": 100, "price": 56000, "originalPrice": 61000, "stock": 7 },
+        { "id": "tr-200", "weightLabel": "200g", "weightGrams": 200, "price": 102000, "originalPrice": 110000, "stock": 9 },
+        { "id": "tr-250", "weightLabel": "250g", "weightGrams": 250, "price": 122000, "originalPrice": 132000, "stock": 6 },
+        { "id": "tr-500", "weightLabel": "500g", "weightGrams": 500, "price": 232000, "originalPrice": 252000, "stock": 4 },
+        { "id": "tr-1000", "weightLabel": "1kg", "weightGrams": 1000, "price": 445000, "originalPrice": 485000, "stock": 2 }
+      ]
+    },
+    {
+      "id": "prod-house-blend-merapi",
+      "slug": "house-blend-espresso-senja",
+      "name": "House Blend Espresso Senja",
+      "category": "house-blend",
+      "kind": "coffee",
+      "origin": "70% Arabika Gayo + 30% Robusta Temanggung",
+      "altitude": "1.100 – 1.600 mdpl",
+      "process": "Washed & Natural Blend",
+      "roastLevel": "Medium",
+      "tastingNotes": ["Hazelnut Panggang", "Karamel Asin", "Kakao"],
+      "flavorProfile": "Chocolate & Nutty",
+      "description": "Racikan andalan untuk mesin espresso rumahan dan kafe kecil. Menghasilkan crema tebal, body mantap, dan manis karamel yang menembus susu dingin maupun oat milk.",
+      "brewGuide": "18g dose : 36g yield, suhu 93°C, waktu ekstraksi 26–29 detik.",
+      "images": [
+        "/images/pouch-house-blend.svg",
+        "/images/pouch-toraja.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": true,
+      "discountPercent": 15,
+      "rating": 4.9,
+      "reviewCount": 267,
+      "batch": {
+        "code": "SN-2612-HB4",
+        "roastedAt": "2026-12-19",
+        "stockTotal": 80,
+        "stockRemaining": 29,
+        "roastProfile": "Medium Espresso"
+      },
+      "supportsGrind": true,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "hb-100", "weightLabel": "100g", "weightGrams": 100, "price": 42000, "originalPrice": 49000, "stock": 22 },
+        { "id": "hb-200", "weightLabel": "200g", "weightGrams": 200, "price": 76000, "originalPrice": 89000, "stock": 20 },
+        { "id": "hb-250", "weightLabel": "250g", "weightGrams": 250, "price": 92000, "originalPrice": 108000, "stock": 18 },
+        { "id": "hb-500", "weightLabel": "500g", "weightGrams": 500, "price": 172000, "originalPrice": 202000, "stock": 14 },
+        { "id": "hb-1000", "weightLabel": "1kg", "weightGrams": 1000, "price": 325000, "originalPrice": 382000, "stock": 10 }
+      ]
+    },
+    {
+      "id": "prod-dark-nusantara",
+      "slug": "blend-malam-dark-roast",
+      "name": "Blend Malam Dark Roast",
+      "category": "house-blend",
+      "kind": "coffee",
+      "origin": "50% Arabika Jawa + 50% Robusta Flores",
+      "altitude": "900 – 1.400 mdpl",
+      "process": "Natural & Honey",
+      "roastLevel": "Dark",
+      "tastingNotes": ["Dark Chocolate", "Toffee", "Asap Halus"],
+      "flavorProfile": "Bold & Smoky",
+      "description": "Sangrai gelap terkontrol tanpa rasa gosong berlebih. Dirancang khusus bagi pencinta kopi hitam kuat, kopi susu gula aren kekinian, dan mokapot pagi hari.",
+      "brewGuide": "16g kopi : 200ml air 88°C, giling Halus/Espresso atau mokapot.",
+      "images": [
+        "/images/pouch-dark-roast.svg",
+        "/images/pouch-house-blend.svg"
+      ],
+      "isPopular": false,
+      "isBestSeller": false,
+      "discountPercent": 10,
+      "rating": 4.7,
+      "reviewCount": 89,
+      "batch": {
+        "code": "SN-2612-DR2",
+        "roastedAt": "2026-12-16",
+        "stockTotal": 50,
+        "stockRemaining": 17,
+        "roastProfile": "Dark Full City+"
+      },
+      "supportsGrind": true,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "dr-100", "weightLabel": "100g", "weightGrams": 100, "price": 38000, "originalPrice": 42000, "stock": 15 },
+        { "id": "dr-200", "weightLabel": "200g", "weightGrams": 200, "price": 68000, "originalPrice": 76000, "stock": 12 },
+        { "id": "dr-250", "weightLabel": "250g", "weightGrams": 250, "price": 82000, "originalPrice": 91000, "stock": 11 },
+        { "id": "dr-500", "weightLabel": "500g", "weightGrams": 500, "price": 154000, "originalPrice": 171000, "stock": 8 },
+        { "id": "dr-1000", "weightLabel": "1kg", "weightGrams": 1000, "price": 292000, "originalPrice": 325000, "stock": 6 }
+      ]
+    },
+    {
+      "id": "prod-drip-bag-assorted",
+      "slug": "drip-bag-explorer-nusantara",
+      "name": "Drip Bag Explorer Nusantara",
+      "category": "drip-bag",
+      "kind": "coffee",
+      "origin": "Gayo, Kintamani, Flores & Toraja",
+      "altitude": "1.300 – 1.800 mdpl",
+      "process": "Assorted Specialty",
+      "roastLevel": "Medium",
+      "tastingNotes": ["Buah Merah", "Madu", "Cokelat"],
+      "flavorProfile": "Fruity & Sweet",
+      "description": "Kantong seduh sekali pakai berisi kopi segar yang baru digiling lalu disegel nitrogen. Tanpa alat seduh tambahan, tinggal gantung di cangkir dan tuang air panas.",
+      "brewGuide": "Tuang 180ml air 90°C bertahap 3 kali selama 2 menit.",
+      "images": [
+        "/images/box-drip-bag.svg",
+        "/images/pouch-single-origin.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": true,
+      "discountPercent": 14,
+      "rating": 4.9,
+      "reviewCount": 183,
+      "batch": {
+        "code": "SN-2612-DB3",
+        "roastedAt": "2026-12-19",
+        "stockTotal": 60,
+        "stockRemaining": 24,
+        "roastProfile": "Medium Drip"
+      },
+      "supportsGrind": false,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "db-100", "weightLabel": "100g (8 sachet)", "weightGrams": 100, "price": 62000, "originalPrice": 72000, "stock": 20 },
+        { "id": "db-200", "weightLabel": "200g (16 sachet)", "weightGrams": 200, "price": 116000, "originalPrice": 135000, "stock": 14 },
+        { "id": "db-500", "weightLabel": "500g (40 sachet)", "weightGrams": 500, "price": 268000, "originalPrice": 310000, "stock": 6 }
+      ]
+    },
+    {
+      "id": "prod-cold-brew-aren",
+      "slug": "cold-brew-concentrate-gula-aren",
+      "name": "Cold Brew Concentrate Gula Aren",
+      "category": "cold-brew",
+      "kind": "beverage",
+      "origin": "Blend Arabika Flores & Jawa",
+      "altitude": "1.200 – 1.500 mdpl",
+      "process": "Cold Steep 16 Jam",
+      "roastLevel": "Medium",
+      "tastingNotes": ["Gula Aren", "Cokelat Halus", "Vanila"],
+      "flavorProfile": "Chocolate & Nutty",
+      "description": "Botol siap seduh rasio 1:1 untuk es kopi susu instan di kulkas rumah. Diseduh dingin selama 16 jam dengan gula aren organik cair terpisah atau langsung tuang susu.",
+      "brewGuide": "Tuang 100ml konsentrat + 100ml susu atau air dingin + es batu.",
+      "images": [
+        "/images/bottle-cold-brew.svg",
+        "/images/pouch-house-blend.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": false,
+      "discountPercent": 10,
+      "rating": 4.8,
+      "reviewCount": 76,
+      "batch": {
+        "code": "SN-2612-CB1",
+        "roastedAt": "2026-12-20",
+        "stockTotal": 30,
+        "stockRemaining": 11,
+        "roastProfile": "Fresh Cold Steep"
+      },
+      "supportsGrind": false,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "cb-250", "weightLabel": "250g (250ml)", "weightGrams": 250, "price": 45000, "originalPrice": 50000, "stock": 14 },
+        { "id": "cb-500", "weightLabel": "500g (500ml)", "weightGrams": 500, "price": 82000, "originalPrice": 92000, "stock": 9 },
+        { "id": "cb-1000", "weightLabel": "1kg (1 Liter)", "weightGrams": 1000, "price": 152000, "originalPrice": 170000, "stock": 5 }
+      ]
+    },
+    {
+      "id": "prod-granola-kakao",
+      "slug": "granola-panggang-kakao-gula-aren",
+      "name": "Granola Panggang Kakao & Gula Aren",
+      "category": "makanan-kemasan",
+      "kind": "snack",
+      "origin": "Dapur Pantry Yogyakarta",
+      "altitude": "Produk Artisan Lokal",
+      "process": "Oven Small-Batch",
+      "roastLevel": "Medium",
+      "tastingNotes": ["Oat Panggang", "Kakao Kulonprogo", "Kenari"],
+      "flavorProfile": "Chocolate & Nutty",
+      "description": "Rolled oat renyah yang dipanggang lambat dengan kakao murni Kulonprogo, kacang kenari, dan manis alami gula aren. Teman sarapan cepat bersama kopi hitam.",
+      "brewGuide": "Nikmati langsung sebagai camilan atau campur yogurt & susu dingin.",
+      "images": [
+        "/images/pouch-granola.svg",
+        "/images/tin-cookies.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": true,
+      "discountPercent": 11,
+      "rating": 4.9,
+      "reviewCount": 134,
+      "batch": {
+        "code": "SN-2612-GR2",
+        "roastedAt": "2026-12-18",
+        "stockTotal": 44,
+        "stockRemaining": 16,
+        "roastProfile": "Baked Fresh"
+      },
+      "supportsGrind": false,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "gr-200", "weightLabel": "200g", "weightGrams": 200, "price": 46000, "originalPrice": 52000, "stock": 18 },
+        { "id": "gr-500", "weightLabel": "500g", "weightGrams": 500, "price": 98000, "originalPrice": 110000, "stock": 10 },
+        { "id": "gr-1000", "weightLabel": "1kg", "weightGrams": 1000, "price": 184000, "originalPrice": 208000, "stock": 4 }
+      ]
+    },
+    {
+      "id": "prod-cookies-espresso",
+      "slug": "butter-cookies-espresso-sea-salt",
+      "name": "Butter Cookies Espresso Sea Salt",
+      "category": "makanan-kemasan",
+      "kind": "snack",
+      "origin": "Dapur Pantry Yogyakarta",
+      "altitude": "Produk Artisan Lokal",
+      "process": "Baked Small-Batch",
+      "roastLevel": "Medium",
+      "tastingNotes": ["Mentega", "Espresso Halus", "Garam Laut"],
+      "flavorProfile": "Chocolate & Nutty",
+      "description": "Cookies renyah-lumer berbahan mentega murni, infusi espresso House Blend Senja, choco chip 65%, dan taburan garam laut Bali yang seimbang.",
+      "brewGuide": "Cocok dicelup ringan ke latte hangat atau dinikmati sore hari.",
+      "images": [
+        "/images/tin-cookies.svg",
+        "/images/pouch-granola.svg"
+      ],
+      "isPopular": true,
+      "isBestSeller": false,
+      "discountPercent": 9,
+      "rating": 4.8,
+      "reviewCount": 68,
+      "batch": {
+        "code": "SN-2612-CK1",
+        "roastedAt": "2026-12-20",
+        "stockTotal": 32,
+        "stockRemaining": 12,
+        "roastProfile": "Baked Fresh"
+      },
+      "supportsGrind": false,
+      "supportsSubscription": true,
+      "variants": [
+        { "id": "ck-100", "weightLabel": "100g (8 keping)", "weightGrams": 100, "price": 32000, "originalPrice": 35000, "stock": 14 },
+        { "id": "ck-250", "weightLabel": "250g (Kaleng)", "weightGrams": 250, "price": 68000, "originalPrice": 75000, "stock": 12 },
+        { "id": "ck-500", "weightLabel": "500g (Bundle 2 Kaleng)", "weightGrams": 500, "price": 128000, "originalPrice": 142000, "stock": 6 }
+      ]
+    },
+    {
+      "id": "prod-sambal-bawang",
+      "slug": "sambal-bawang-teri-medan-kemasan",
+      "name": "Sambal Bawang Teri Medan Toples",
+      "category": "makanan-kemasan",
+      "kind": "snack",
+      "origin": "Dapur Pantry Yogyakarta",
+      "altitude": "Tanpa Pengawet Sintetis",
+      "process": "Masak Tumis Lambat",
+      "roastLevel": "Dark",
+      "tastingNotes": ["Pedas Gurih", "Bawang Merah", "Teri Renyah"],
+      "flavorProfile": "Bold & Smoky",
+      "description": "Teman makan praktis anak kos dan pekerja kantor. Dibuat dari cabai rawit segar, bawang merah utuh, dan teri Medan goreng dalam toples kaca kedap udara.",
+      "brewGuide": "Simpan di kulkas setelah dibuka, gunakan sendok bersih & kering.",
+      "images": [
+        "/images/jar-sambal.svg",
+        "/images/pouch-granola.svg"
+      ],
+      "isPopular": false,
+      "isBestSeller": false,
+      "discountPercent": 10,
+      "rating": 4.9,
+      "reviewCount": 91,
+      "batch": {
+        "code": "SN-2612-SM4",
+        "roastedAt": "2026-12-18",
+        "stockTotal": 50,
+        "stockRemaining": 23,
+        "roastProfile": "Fresh Jar"
+      },
+      "supportsGrind": false,
+      "supportsSubscription": false,
+      "variants": [
+        { "id": "sm-200", "weightLabel": "200g (Toples)", "weightGrams": 200, "price": 39000, "originalPrice": 44000, "stock": 20 },
+        { "id": "sm-500", "weightLabel": "500g (Paket 2 Toples+)", "weightGrams": 500, "price": 86000, "originalPrice": 96000, "stock": 9 }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "name": "Raka Prasetya",
+      "city": "Bandung",
+      "product": "Aceh Gayo Natural Takengon",
+      "rating": 5,
+      "comment": "Tanggal sangrai beneran baru 2 hari waktu sampai. Aroma stroberinya keluar banget di V60 tanpa perlu repot tanya stok lewat WhatsApp."
+    },
+    {
+      "id": "rev-2",
+      "name": "Nadia Larasati",
+      "city": "Jakarta Selatan",
+      "product": "House Blend Espresso Senja",
+      "rating": 5,
+      "comment": "Langganan 1kg tiap 2 minggu untuk mesin espresso di rumah. Crema tebal, diskon otomatis 12%, checkout QRIS langsung selesai."
+    },
+    {
+      "id": "rev-3",
+      "name": "Dimas Wijaya",
+      "city": "Yogyakarta",
+      "product": "Drip Bag Explorer Nusantara",
+      "rating": 5,
+      "comment": "Sering pesan pakai kurir instan bareng Cookies Espresso untuk tamu kantor. Hitungan ongkir dari berat keranjang juga transparan."
+    }
+  ]
+}

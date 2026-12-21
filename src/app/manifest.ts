@@ -2,13 +2,16 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Sangrai Nusantara Roastery",
+    short_name: "SangraiNusantara",
+    description:
+      "Toko online kopi sangrai segar & makanan kemasan artisan Indonesia. Pilih berat, gilingan, langganan bulanan, dan checkout cepat.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#faf6f0",
+    theme_color: "#7c2d12",
+    lang: "id",
+    categories: ["food", "shopping"],
     icons: [
       {
         src: "/icon-192x192.png",
