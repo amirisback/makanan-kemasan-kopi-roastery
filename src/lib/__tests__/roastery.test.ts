@@ -22,7 +22,7 @@ function makeCartItem(overrides: Partial<CartItem> = {}): CartItem {
     productId: "prod-gayo-natural",
     slug: "aceh-gayo-natural-takengon",
     name: "Aceh Gayo Natural Takengon",
-    image: "/images/pouch-single-origin.svg",
+    image: "/images/pouch-single-origin.webp",
     variantId: "gayo-250",
     weightLabel: "250g",
     weightGrams: 250,

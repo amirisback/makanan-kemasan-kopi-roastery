@@ -24,31 +24,31 @@
       "id": "single-origin",
       "label": "Single Origin",
       "description": "Biji kopi satu kebun dengan karakter terroir jelas untuk V60 & pour over.",
-      "image": "/images/pouch-single-origin.svg"
+      "image": "/images/pouch-single-origin.webp"
     },
     {
       "id": "house-blend",
       "label": "House Blend",
       "description": "Racikan seimbang espresso & kopi susu dengan crema tebal dan body manis.",
-      "image": "/images/pouch-house-blend.svg"
+      "image": "/images/pouch-house-blend.webp"
     },
     {
       "id": "drip-bag",
       "label": "Drip Bag",
       "description": "Praktis tinggal tuang air panas di kantor, perjalanan, atau meja kerja.",
-      "image": "/images/box-drip-bag.svg"
+      "image": "/images/box-drip-bag.webp"
     },
     {
       "id": "cold-brew",
       "label": "Cold Brew",
       "description": "Ekstraksi dingin 16 jam siap minum dengan keasaman rendah dan rasa bersih.",
-      "image": "/images/bottle-cold-brew.svg"
+      "image": "/images/bottle-cold-brew.webp"
     },
     {
       "id": "makanan-kemasan",
       "label": "Makanan Kemasan",
       "description": "Granola panggang, cookies mentega, dan sambal artisan pendamping seduhan.",
-      "image": "/images/pouch-granola.svg"
+      "image": "/images/pouch-granola.webp"
     }
   ],
   "grindOptions": [
@@ -202,8 +202,8 @@
       "description": "Arabika dataran tinggi Takengon yang difermentasi natural 72 jam. Menghasilkan aroma stroberi matang, manis gula aren bersih, dan aftertaste cokelat susu yang lembut saat diseduh V60.",
       "brewGuide": "15g kopi : 240ml air 92°C, giling Sedang/V60, total waktu 2:35 menit.",
       "images": [
-        "/images/pouch-single-origin.svg",
-        "/images/pouch-gayo-detail.svg"
+        "/images/pouch-single-origin.webp",
+        "/images/pouch-gayo-detail.webp"
       ],
       "isPopular": true,
       "isBestSeller": true,
@@ -242,8 +242,8 @@
       "description": "Tumbuh berdampingan dengan kebun jeruk di lereng Gunung Batur. Keasaman jeruk segar yang cerah dipadu manis madu hutan dan akhir rasa teh melati yang ringan.",
       "brewGuide": "14g kopi : 225ml air 93°C, giling Sedang/V60, blooming 35 detik.",
       "images": [
-        "/images/pouch-kintamani.svg",
-        "/images/pouch-single-origin.svg"
+        "/images/pouch-kintamani.webp",
+        "/images/pouch-single-origin.webp"
       ],
       "isPopular": true,
       "isBestSeller": false,
@@ -282,8 +282,8 @@
       "description": "Klasik Toraja bertubuh penuh dengan keasaman rendah, karakter cokelat hitam yang pekat, serta sentuhan rempah hangat. Sangat nikmat sebagai French Press maupun kopi tubruk premium.",
       "brewGuide": "18g kopi : 270ml air 91°C, giling Kasar/French Press, seduh 4 menit.",
       "images": [
-        "/images/pouch-toraja.svg",
-        "/images/pouch-single-origin.svg"
+        "/images/pouch-toraja.webp",
+        "/images/pouch-single-origin.webp"
       ],
       "isPopular": false,
       "isBestSeller": true,
@@ -322,8 +322,8 @@
       "description": "Racikan andalan untuk mesin espresso rumahan dan kafe kecil. Menghasilkan crema tebal, body mantap, dan manis karamel yang menembus susu dingin maupun oat milk.",
       "brewGuide": "18g dose : 36g yield, suhu 93°C, waktu ekstraksi 26–29 detik.",
       "images": [
-        "/images/pouch-house-blend.svg",
-        "/images/pouch-toraja.svg"
+        "/images/pouch-house-blend.webp",
+        "/images/pouch-toraja.webp"
       ],
       "isPopular": true,
       "isBestSeller": true,
@@ -362,8 +362,8 @@
       "description": "Sangrai gelap terkontrol tanpa rasa gosong berlebih. Dirancang khusus bagi pencinta kopi hitam kuat, kopi susu gula aren kekinian, dan mokapot pagi hari.",
       "brewGuide": "16g kopi : 200ml air 88°C, giling Halus/Espresso atau mokapot.",
       "images": [
-        "/images/pouch-dark-roast.svg",
-        "/images/pouch-house-blend.svg"
+        "/images/pouch-dark-roast.webp",
+        "/images/pouch-house-blend.webp"
       ],
       "isPopular": false,
       "isBestSeller": false,
@@ -402,8 +402,8 @@
       "description": "Kantong seduh sekali pakai berisi kopi segar yang baru digiling lalu disegel nitrogen. Tanpa alat seduh tambahan, tinggal gantung di cangkir dan tuang air panas.",
       "brewGuide": "Tuang 180ml air 90°C bertahap 3 kali selama 2 menit.",
       "images": [
-        "/images/box-drip-bag.svg",
-        "/images/pouch-single-origin.svg"
+        "/images/box-drip-bag.webp",
+        "/images/pouch-single-origin.webp"
       ],
       "isPopular": true,
       "isBestSeller": true,
@@ -440,8 +440,8 @@
       "description": "Botol siap seduh rasio 1:1 untuk es kopi susu instan di kulkas rumah. Diseduh dingin selama 16 jam dengan gula aren organik cair terpisah atau langsung tuang susu.",
       "brewGuide": "Tuang 100ml konsentrat + 100ml susu atau air dingin + es batu.",
       "images": [
-        "/images/bottle-cold-brew.svg",
-        "/images/pouch-house-blend.svg"
+        "/images/bottle-cold-brew.webp",
+        "/images/pouch-house-blend.webp"
       ],
       "isPopular": true,
       "isBestSeller": false,
@@ -478,8 +478,8 @@
       "description": "Rolled oat renyah yang dipanggang lambat dengan kakao murni Kulonprogo, kacang kenari, dan manis alami gula aren. Teman sarapan cepat bersama kopi hitam.",
       "brewGuide": "Nikmati langsung sebagai camilan atau campur yogurt & susu dingin.",
       "images": [
-        "/images/pouch-granola.svg",
-        "/images/tin-cookies.svg"
+        "/images/pouch-granola.webp",
+        "/images/tin-cookies.webp"
       ],
       "isPopular": true,
       "isBestSeller": true,
@@ -516,8 +516,8 @@
       "description": "Cookies renyah-lumer berbahan mentega murni, infusi espresso House Blend Senja, choco chip 65%, dan taburan garam laut Bali yang seimbang.",
       "brewGuide": "Cocok dicelup ringan ke latte hangat atau dinikmati sore hari.",
       "images": [
-        "/images/tin-cookies.svg",
-        "/images/pouch-granola.svg"
+        "/images/tin-cookies.webp",
+        "/images/pouch-granola.webp"
       ],
       "isPopular": true,
       "isBestSeller": false,
@@ -554,8 +554,8 @@
       "description": "Teman makan praktis anak kos dan pekerja kantor. Dibuat dari cabai rawit segar, bawang merah utuh, dan teri Medan goreng dalam toples kaca kedap udara.",
       "brewGuide": "Simpan di kulkas setelah dibuka, gunakan sendok bersih & kering.",
       "images": [
-        "/images/jar-sambal.svg",
-        "/images/pouch-granola.svg"
+        "/images/jar-sambal.webp",
+        "/images/pouch-granola.webp"
       ],
       "isPopular": false,
       "isBestSeller": false,

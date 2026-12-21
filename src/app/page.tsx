@@ -89,7 +89,7 @@ export default async function HomePage() {
           <div className="min-w-0">
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
               <Image
-                src="/images/hero-roastery.svg"
+                src="/images/hero-roastery.webp"
                 alt="Koleksi pouch kopi Sangrai Nusantara dan botol cold brew gula aren"
                 fill
                 priority
